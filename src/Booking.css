@@ -1,0 +1,81 @@
+.booking-container {
+  background: linear-gradient(to bottom right, #fffdf7, #ffe3e3);
+  border-radius: 16px;
+  padding: 30px;
+  width: 480px;
+  margin: 40px auto;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.booking-container h1 {
+  color: #b71c1c;
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.booking-form input,
+.booking-form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.booking-form input:focus,
+.booking-form select:focus {
+  border-color: #b71c1c;
+  outline: none;
+  box-shadow: 0 0 6px rgba(183, 28, 28, 0.4);
+}
+
+.member-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  background: #fff5f5;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.prasadam-section label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.pay-button {
+  background: #b71c1c;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.pay-button:hover {
+  background: #880e4f;
+}
+
+.confirmation {
+  margin-top: 25px;
+  background: #f1f8e9;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #aed581;
+  color: #33691e;
+}

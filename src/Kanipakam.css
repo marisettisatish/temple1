@@ -1,0 +1,149 @@
+/* 🌸 General Page Layout */
+.temple-page {
+  min-height: 100vh;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.8),
+    rgba(0,0,0,0.85)
+  );
+  color: #fff7e6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 60px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🌼 Header */
+.temple-header {
+  width: 100%;
+  text-align: center;
+  padding: 20px 0;
+  background-color: rgba(0,0,0,0.5);
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(5px);
+}
+
+.temple-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: gold;
+  text-shadow: 0 0 12px rgba(255,215,0,0.7);
+}
+
+.home-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: gold;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  background-color: darkorange;
+  transform: scale(1.05);
+}
+
+/* 🌅 Hero Image */
+.temple-image-container {
+  margin-top: 25px;
+  width: 90%;
+  max-width: 800px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(255,215,0,0.3);
+}
+
+.temple-main-image {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  transition: transform 0.4s ease;
+}
+
+.temple-main-image:hover {
+  transform: scale(1.05);
+}
+
+/* 💫 Buttons Section */
+.button-container {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
+
+.temple-btn {
+  background-color: gold;
+  color: black;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+  border: none;
+  cursor: pointer;
+}
+
+.temple-btn:hover {
+  background-color: darkorange;
+  color: white;
+  transform: scale(1.08);
+}
+
+/* 💰 Price Details Section */
+.price-details {
+  margin-top: 40px;
+  background: rgba(0,0,0,0.6);
+  padding: 25px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 750px;
+  text-align: left;
+  box-shadow: 0 0 15px rgba(255,215,0,0.3);
+}
+
+.price-details h2 {
+  color: gold;
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+}
+
+.price-details ul {
+  list-style: none;
+  padding: 0;
+}
+
+.price-details li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  font-size: 1.05rem;
+}
+
+.price-details li strong {
+  color: #ffdf00;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .temple-title {
+    font-size: 2rem;
+  }
+
+  .temple-btn {
+    font-size: 0.9rem;
+    padding: 10px 15px;
+  }
+
+  .price-details {
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,14 @@
+/* PaymentPage.css */
+.payment-container {
+  max-width:640px;
+  margin:36px auto;
+  padding:20px;
+  background:#fff;
+  border-radius:12px;
+  box-shadow:0 8px 18px rgba(0,0,0,0.06);
+  text-align:center;
+}
+.payment-container h2 { color:var(--primary); }
+.payment-container button {
+  padding:12px 22px; border-radius:8px; background:var(--accent); color:#fff; border:none; cursor:pointer;
+}

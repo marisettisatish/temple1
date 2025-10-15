@@ -1,0 +1,60 @@
+/* App.css - global styles */
+:root{
+  --primary:#8b0000;
+  --accent:#ff6600;
+  --card-bg:#ffffff;
+  --muted:#666666;
+  --glass: rgba(255,255,255,0.85);
+  --dark-overlay: rgba(0,0,0,0.6);
+}
+
+* { box-sizing: border-box; }
+body {
+  margin:0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg,#f5f2ee,#fffaf0);
+  color: #222;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.container {
+  width: 95%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Utility */
+.center { text-align:center; }
+.row { display:flex; gap:16px; align-items:center; }
+.col { flex:1; }
+
+/* Buttons */
+.btn {
+  display:inline-block;
+  padding:10px 18px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+}
+.btn-primary { background: var(--primary); color:#fff; }
+.btn-cta { background: var(--accent); color:#fff; }
+.btn-ghost {
+  background: transparent; border: 2px solid var(--primary); color: var(--primary);
+}
+
+/* Card */
+.card {
+  background: var(--card-bg);
+  border-radius:12px;
+  padding:18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+/* responsive */
+@media (max-width:800px){
+  .row { flex-direction:column; }
+  .temple-image { width:100% !important; height:auto !important; }
+}

@@ -1,0 +1,66 @@
+.landing-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 16px;
+  background-image: url("https://www.poojn.in/wp-content/uploads/2025/02/Chennakesava-Swamy-TemplesTelangana-Andhra-PradeshA-Complete-Guide.jpeg.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+/* heading box to avoid image behind text */
+.title {
+  margin-top: 20px;
+  font-size: 46px;
+  font-weight: 800;
+  color: gold;
+  background: rgba(0, 0, 0, 0.65);
+  padding: 12px 22px;
+  border-radius: 10px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* center button */
+.open-btn {
+  padding: 14px 28px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(0, 0, 120, 0.85);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+.open-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  background: rgba(0, 0, 160, 0.95);
+}
+
+/* footer scrolling names */
+footer {
+  width: 100%;
+  padding: 12px 0;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 10px;
+  margin-top: 16px;
+}
+.scroll-container p {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scroll-left 18s linear infinite;
+  font-size: 18px;
+  color: #ffd966;
+  margin: 0;
+}
+@keyframes scroll-left {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}

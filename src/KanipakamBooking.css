@@ -1,0 +1,91 @@
+.booking-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #111, #222, #111);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.booking-container h2 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: gold;
+  text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+  margin-bottom: 25px;
+}
+
+.back-btn {
+  background: transparent;
+  color: gold;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 15px;
+  text-align: left;
+}
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+.booking-form {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.booking-form label {
+  font-weight: 500;
+  color: #ffd700;
+}
+
+.booking-form input,
+.booking-form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #1b1b1b;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.booking-form input:focus,
+.booking-form select:focus {
+  border-color: gold;
+  box-shadow: 0 0 5px gold;
+}
+
+.member-inputs {
+  display: flex;
+  gap: 10px;
+}
+
+.submit-btn {
+  background: gold;
+  color: black;
+  padding: 12px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.submit-btn:hover {
+  background: #ffb400;
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.6);
+}
+
+@media (max-width: 600px) {
+  .booking-form {
+    padding: 20px;
+  }
+}
